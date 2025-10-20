@@ -1,0 +1,26 @@
+[
+    {
+        "id": "1",
+        "name":"Taza mama",
+        "price" : 7500,
+        "category": "estampado",
+        "description": "Taza de ceramica con diseño para Mamá",
+        "imageUrl" : "/images/taza.png"
+    },
+    {
+        "id": "2",
+        "name":"Amigurumi",
+        "price" : 4800,
+        "category": "tejido",
+        "description": "Muñeco tejido a mano de 20cm",
+        "imageUrl" : "/images/Amigurumi.png"
+    },
+    {
+        "id": "3",
+        "name":"Remera estampada",
+        "price" : 18500,
+        "category": "estampado",
+        "description": "Remera de algodón con diseño estampado en DTF",
+        "imageUrl" : "/images/remera.png"
+    }
+]
